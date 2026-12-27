@@ -15,7 +15,7 @@ jobs:
         run: |
           unzip -o a-share-sentiment-radar-bootstrap.zip -d .
           rm a-share-sentiment-radar-bootstrap.zip
-          git rm -f .github/workflows/unpack-bootstrap.yml
+          rm -rf .github/workflows/daily-pages.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
