@@ -1,6 +1,7 @@
 # 情绪罗盘日报 · 2026-12-25
 
-> 数据源：Tushare Pro ｜ 生成时间：2026/12/28 01:41:45
+> 数据源：Tushare Pro ｜ 生成时间：2026/12/28 02:31:59
+> 可视化看板：https://Gongson.github.io/a-share-sentiment-radar/
 
 ## 一句话结论
 
