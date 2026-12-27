@@ -1,0 +1,18 @@
+{
+  "name": "a-share-sentiment-radar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A-share 30-trading-day sentiment and structure dashboard (26 indicators, Tushare-ready).",
+  "scripts": {
+    "start": "node server.mjs",
+    "fetch:data": "node scripts/fetch_history.mjs",
+    "compute:dashboard": "node lib/compute_dashboard.mjs",
+    "export:static": "node scripts/export_static.mjs",
+    "build:live": "node scripts/fetch_history.mjs && node lib/compute_dashboard.mjs",
+    "build:pages": "node scripts/fetch_history.mjs && node lib/compute_dashboard.mjs && node scripts/export_static.mjs"
+  },
+  "dependencies": {
+    "tunnelmole": "^2.4.4"
+  }
+}
