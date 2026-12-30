@@ -1,9 +1,6 @@
 name: Daily sentiment dashboard
 
 on:
-  schedule:
-    # GitHub Actions cron is UTC. 13:00 UTC = 21:00 Asia/Shanghai (Mon-Fri).
-    - cron: "0 13 * * 1-5"
   workflow_dispatch:
 
 permissions:
